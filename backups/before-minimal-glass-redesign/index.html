@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rita's London List</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero__inner">
+        <h1>Rita's London List</h1>
+        <p class="subtitle">
+          An evolving curation of London’s cafés, restaurants and bars—shaped by atmosphere, detail and personal taste.
+        </p>
+        <dl class="stats" aria-label="Collection stats">
+          <div class="stat">
+            <dt id="totalPlaces">0</dt>
+            <dd>places</dd>
+          </div>
+          <div class="stat">
+            <dt id="categoryCount">0</dt>
+            <dd>categories</dd>
+          </div>
+          <div class="stat">
+            <dt id="topPickCount">0</dt>
+            <dd>top picks</dd>
+          </div>
+        </dl>
+      </div>
+    </header>
+
+    <main>
+      <section class="top-picks" aria-label="Top pick restaurants">
+        <div class="top-picks__inner">
+          <div class="section-heading">
+            <p class="eyebrow">Top Picks</p>
+          </div>
+          <div id="topPickRail" class="top-pick-rail"></div>
+        </div>
+      </section>
+
+      <section class="filters" aria-label="Filters">
+        <div class="filters__inner">
+          <div class="search-row">
+            <label class="search-label" for="searchInput">Search</label>
+            <input id="searchInput" type="search" placeholder="Search by name, cuisine, area, or note">
+            <p id="resultCount" class="result-count" aria-live="polite">0 of 0 places</p>
+          </div>
+
+          <div class="filter-group" aria-label="Type filters">
+            <p class="filter-title">Type</p>
+            <div id="typeFilters" class="chip-row"></div>
+          </div>
+
+          <div class="filter-group" aria-label="Cuisine filters">
+            <p class="filter-title">Cuisine</p>
+            <div id="cuisineFilters" class="chip-row"></div>
+          </div>
+
+          <div class="filter-group" aria-label="Area filters">
+            <p class="filter-title">Area</p>
+            <div id="areaFilters" class="chip-row"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="results" aria-label="Places">
+        <div id="placeGrid" class="place-grid"></div>
+        <div id="emptyState" class="empty-state" hidden>
+          <h2>No places found</h2>
+          <p>Try a broader search or a different filter.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="data/places.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
